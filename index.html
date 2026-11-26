@@ -10,42 +10,43 @@
   <meta property="og:type" content="website">
   <title>μSide — Small projects & curious experiments</title>
   <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/language.css">
 </head>
 <body>
   <header class="topbar">
     <a class="wordmark" href="/" aria-label="μSide home"><span>μ</span>Side</a>
-    <nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="#about">About</a></nav>
+    <div class="nav-actions"><nav aria-label="Main navigation"><a href="#projects" data-i18n="navProjects">Projects</a><a href="#about" data-i18n="navAbout">About</a><a href="https://github.com/muside">GitHub ↗</a></nav><div class="language" aria-label="Language"><button data-lang="en">EN</button><button data-lang="zh">中文</button></div></div>
   </header>
 
   <main>
     <section class="hero" aria-labelledby="hero-title">
-      <p class="kicker"><span></span> Independent experiments, thoughtfully small.</p>
+      <p class="kicker"><span></span> <span data-i18n="kicker">Independent experiments, thoughtfully small.</span></p>
       <h1 id="hero-title"><span>μ</span>Side</h1>
-      <p class="lead">Small side projects,<br>playful ideas &amp; curious experiments.</p>
-      <p class="intro">A quiet corner for things worth making—even when they do not need to become big things.</p>
-      <a class="scroll-cue" href="#projects">Explore the current quest <span>↓</span></a>
+      <p class="lead" data-i18n="lead">Small side projects,<br>playful ideas &amp; curious experiments.</p>
+      <p class="intro" data-i18n="intro">A quiet corner for things worth making—even when they do not need to become big things.</p>
+      <a class="scroll-cue" href="#projects"><span data-i18n="explore">Explore the current quest</span> <span>↓</span></a>
     </section>
 
     <section class="projects" id="projects" aria-labelledby="projects-title">
-      <div class="section-heading"><p>Selected project</p><h2 id="projects-title">Currently on the μSide</h2></div>
+      <div class="section-heading"><p data-i18n="selected">Selected project</p><h2 id="projects-title" data-i18n="current">Currently on the μSide</h2></div>
       <a class="project-card" href="/research-habitat/">
-        <div class="card-meta"><span>QUEST 001</span><span>WEB TOY</span><span class="status">PLAYABLE</span></div>
+        <div class="card-meta"><span data-i18n="quest">QUEST 001</span><span data-i18n="toy">WEB TOY</span><span class="status" data-i18n="playable">PLAYABLE</span></div>
         <div class="card-body">
           <div><p class="project-number">01</p><h3>Research<br><em>Habitat</em></h3></div>
-          <div class="project-copy"><p>Find your natural research environment.</p><span>Public OpenReview data meets an eight-question research-style quiz.</span></div>
+          <div class="project-copy"><p data-i18n="rhTagline">Find your natural research environment.</p><span data-i18n="rhDescription">Public OpenReview data meets a ten-question research-style quiz.</span></div>
           <div class="arrow" aria-hidden="true">↗</div>
         </div>
       </a>
-      <div class="future"><span>02</span><p>Another small idea is taking shape.</p><small>FUTURE QUEST</small></div>
+      <div class="future"><span>02</span><p data-i18n="future">Another small idea is taking shape.</p><small data-i18n="futureQuest">FUTURE QUEST</small></div>
     </section>
 
     <section class="about" id="about" aria-labelledby="about-title">
-      <p class="section-label">About the workshop</p>
-      <div><h2 id="about-title">Small enough<br>to stay curious.</h2><p>μSide is a home for side projects, web toys, experiments, and ideas that are more interesting than practical. Built carefully, shared lightly.</p></div>
+      <p class="section-label" data-i18n="aboutLabel">About the workshop</p>
+      <div><h2 id="about-title" data-i18n="aboutTitle">Small enough<br>to stay curious.</h2><p data-i18n="aboutText">μSide is a home for side projects, web toys, experiments, and ideas that are more interesting than practical. Built carefully, shared lightly.</p></div>
     </section>
   </main>
 
-  <footer><a class="wordmark" href="/"><span>μ</span>Side</a><div><a href="mailto:hello.muside@gmail.com">hello.muside@gmail.com</a><a href="https://github.com/muside">GitHub ↗</a></div><p>Made on the μSide.</p></footer>
+  <footer><a class="wordmark" href="/"><span>μ</span>Side</a><div><a href="mailto:hello.muside@gmail.com">hello.muside@gmail.com</a><a href="https://github.com/muside">GitHub ↗</a></div><p data-i18n="footer">Made on the μSide.</p></footer>
   <script type="module" src="/script.js"></script>
 </body>
 </html>
